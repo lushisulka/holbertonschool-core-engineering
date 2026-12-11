@@ -1,5 +1,4 @@
 #!/usr/bin/env python3
-"""Print structured and deterministic Python output."""
 
 language = "Python"
 version = 3
@@ -8,5 +7,5 @@ computation = True
 
 print(f"Language: {language}")
 print(f"Version: {version}")
-print(f"Pi approx: {pi:.2f}")
+print("Pi approx: {:.2f}".format(pi))
 print(f"Computation valid: {computation}")
